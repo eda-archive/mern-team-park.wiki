@@ -1,4 +1,4 @@
-## Team Titles and Positions
+# Team Titles and Positions
 ### Gabor Kurucz: *Frontend Lead*
 **Primary Domain of Operations:** *Front* (frontend/{utils, actions, reducers, store, components}, entrypoint, CSS)
 
@@ -20,7 +20,7 @@ As the Deputy Ops, Mr. Rose is responsible for coordinating data flows unhindere
 As the Project Director, Mr. Arndt is responsible for the overall management and support of the team, to include prioritizing tasks for execution in task management software, allocating human resources to blockers as they arise, reviewing submitted pull requests and finalizing code commits to the project master branch. The Project Director will also liaise with a/A authority overseeing the student project and manage daily team standups in order to align the team's vision and ensure a successful project launch.
 
 
-
+# Anticipated Daily Schedule
 ### Week 14, Day 1
 **Team Member** | **Primary Task** | **Daily Report**
 :-|:-|:-
