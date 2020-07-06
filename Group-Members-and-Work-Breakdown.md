@@ -56,7 +56,7 @@ As the Project Director, Mr. Arndt is responsible for the overall management and
 ### Week 14, Day 5
 **Team Member** | **Primary Task** | **Daily Report**
 :-|:-|:-
-*Elisha Park* | Add README Details, Bask in Glory |
-*Eric Arndt* | Finalize README, Presentation |
-*Ben Rose* | Add README Details, Bask in Glory |
-*Gabor Kurucz* | Add README Details, Bask in Glory |
+*Elisha Park* | Add README Details, Bask in Glory, Plan Further Development |
+*Eric Arndt* | Finalize README, Presentation, Plan Further Development |
+*Ben Rose* | Add README Details, Bask in Glory, Plan Further Development |
+*Gabor Kurucz* | Add README Details, Bask in Glory, Plan Further Development |
